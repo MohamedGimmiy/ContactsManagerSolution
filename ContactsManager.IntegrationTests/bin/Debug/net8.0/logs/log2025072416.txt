@@ -1,0 +1,27 @@
+2025-07-24 16:32:14.963 +03:00 [INF] User profile is available. Using 'C:\Users\moham\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-07-24 16:32:15.060 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost/Persons/Index - null null
+2025-07-24 16:32:15.070 +03:00 [INF] Request:
+Protocol: HTTP/1.1
+Method: GET
+Scheme: http
+PathBase: 
+Path: /Persons/Index
+2025-07-24 16:32:15.082 +03:00 [INF] Executing endpoint 'CRUDExample.Controllers.PersonsController.Index (ContactsManager.UI)'
+2025-07-24 16:32:15.098 +03:00 [INF] Route matched with {action = "Index", controller = "Persons"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Index(System.String, System.String, System.String, ServiceContracts.Enums.SortedOrderOptions) on controller CRUDExample.Controllers.PersonsController (ContactsManager.UI).
+2025-07-24 16:32:15.191 +03:00 [INF] PersonsListActionFilter.OnActionExecuting method
+2025-07-24 16:32:15.192 +03:00 [INF] Index action of persons controller
+2025-07-24 16:32:15.196 +03:00 [INF] GetFilteredPersons of personsService
+2025-07-24 16:32:15.708 +03:00 [INF] Time for filtered person from Database completed in 511.2 ms
+2025-07-24 16:32:15.712 +03:00 [INF] GetSortedPersons of personsService
+2025-07-24 16:32:15.714 +03:00 [INF] PersonsListActionFilter.OnActionExecuted method
+2025-07-24 16:32:15.740 +03:00 [INF] Executing ViewResult, running view Index.
+2025-07-24 16:32:15.854 +03:00 [INF] Executed ViewResult - view Index executed in 114.5169ms.
+2025-07-24 16:32:15.856 +03:00 [INF] Executed action CRUDExample.Controllers.PersonsController.Index (ContactsManager.UI) in 756.8935ms
+2025-07-24 16:32:15.856 +03:00 [INF] Executed endpoint 'CRUDExample.Controllers.PersonsController.Index (ContactsManager.UI)'
+2025-07-24 16:32:15.858 +03:00 [INF] HTTP GET /Persons/Index responded 200 in 784.9797 ms
+2025-07-24 16:32:15.859 +03:00 [INF] Response:
+StatusCode: 200
+X-Global-Filter: [Redacted]
+X-Custom-Key: [Redacted]
+Content-Type: text/html; charset=utf-8
+2025-07-24 16:32:15.864 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost/Persons/Index - 200 null text/html; charset=utf-8 805.4467ms

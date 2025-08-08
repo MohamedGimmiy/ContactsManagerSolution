@@ -1,0 +1,511 @@
+2025-07-29 22:38:51.236 +03:00 [INF] User profile is available. Using 'C:\Users\moham\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-07-29 22:38:51.457 +03:00 [INF] Now listening on: http://localhost:5135
+2025-07-29 22:38:51.492 +03:00 [INF] Application started. Press Ctrl+C to shut down.
+2025-07-29 22:38:51.493 +03:00 [INF] Hosting environment: Development
+2025-07-29 22:38:51.494 +03:00 [INF] Content root path: C:\Users\moham\source\repos\ContactsManagerSolution\ContactsManager.UI
+2025-07-29 22:38:52.661 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5135/ - null null
+2025-07-29 22:38:52.827 +03:00 [INF] Request:
+Protocol: HTTP/1.1
+Method: GET
+Scheme: http
+PathBase: 
+Path: /
+2025-07-29 22:38:52.880 +03:00 [INF] Authorization failed. These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user.
+2025-07-29 22:38:52.896 +03:00 [INF] AuthenticationScheme: Identity.Application was challenged.
+2025-07-29 22:38:52.899 +03:00 [INF] HTTP GET / responded 302 in 67.3620 ms
+2025-07-29 22:38:52.904 +03:00 [INF] Response:
+StatusCode: 302
+Location: http://localhost:5135/Account/Login?ReturnUrl=%2F
+2025-07-29 22:38:52.911 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5135/ - 302 0 null 262.8284ms
+2025-07-29 22:38:52.919 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5135/Account/Login?ReturnUrl=%2F - null null
+2025-07-29 22:38:52.927 +03:00 [INF] Request:
+Protocol: HTTP/1.1
+Method: GET
+Scheme: http
+PathBase: 
+Path: /Account/Login
+2025-07-29 22:38:52.942 +03:00 [INF] Executing endpoint 'ContactsManager.UI.Controllers.AccountController.Login (ContactsManager.UI)'
+2025-07-29 22:38:52.994 +03:00 [INF] Route matched with {action = "Login", controller = "Account"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Login() on controller ContactsManager.UI.Controllers.AccountController (ContactsManager.UI).
+2025-07-29 22:38:53.160 +03:00 [INF] Executing ViewResult, running view Login.
+2025-07-29 22:38:53.365 +03:00 [INF] Executed ViewResult - view Login executed in 208.7796ms.
+2025-07-29 22:38:53.370 +03:00 [INF] Executed action ContactsManager.UI.Controllers.AccountController.Login (ContactsManager.UI) in 372.859ms
+2025-07-29 22:38:53.373 +03:00 [INF] Executed endpoint 'ContactsManager.UI.Controllers.AccountController.Login (ContactsManager.UI)'
+2025-07-29 22:38:53.374 +03:00 [INF] HTTP GET /Account/Login responded 200 in 445.3799 ms
+2025-07-29 22:38:53.377 +03:00 [INF] Response:
+StatusCode: 200
+Content-Type: text/html; charset=utf-8
+Date: Tue, 29 Jul 2025 19:38:52 GMT
+Server: Kestrel
+Cache-Control: [Redacted]
+Pragma: [Redacted]
+Set-Cookie: [Redacted]
+Transfer-Encoding: chunked
+X-Global-Filter: [Redacted]
+X-Frame-Options: [Redacted]
+2025-07-29 22:38:53.385 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5135/Account/Login?ReturnUrl=%2F - 200 null text/html; charset=utf-8 466.3105ms
+2025-07-29 22:38:53.410 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5135/_framework/aspnetcore-browser-refresh.js - null null
+2025-07-29 22:38:53.414 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5135/_vs/browserLink - null null
+2025-07-29 22:38:53.414 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5135/font-awesome/js/fontawesome.min.js - null null
+2025-07-29 22:38:53.431 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5135/_framework/aspnetcore-browser-refresh.js - 200 16521 application/javascript; charset=utf-8 20.7ms
+2025-07-29 22:38:53.434 +03:00 [INF] Request:
+Protocol: HTTP/1.1
+Method: GET
+Scheme: http
+PathBase: 
+Path: /font-awesome/js/fontawesome.min.js
+2025-07-29 22:38:53.457 +03:00 [INF] Authorization failed. These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user.
+2025-07-29 22:38:53.460 +03:00 [INF] AuthenticationScheme: Identity.Application was challenged.
+2025-07-29 22:38:53.461 +03:00 [INF] HTTP GET /font-awesome/js/fontawesome.min.js responded 302 in 14.3498 ms
+2025-07-29 22:38:53.465 +03:00 [INF] Response:
+StatusCode: 302
+Location: http://localhost:5135/Account/Login?ReturnUrl=%2Ffont-awesome%2Fjs%2Ffontawesome.min.js
+2025-07-29 22:38:53.466 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5135/font-awesome/js/fontawesome.min.js - 302 0 null 52.3648ms
+2025-07-29 22:38:53.474 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5135/Account/Login?ReturnUrl=%2Ffont-awesome%2Fjs%2Ffontawesome.min.js - null null
+2025-07-29 22:38:53.478 +03:00 [INF] Request:
+Protocol: HTTP/1.1
+Method: GET
+Scheme: http
+PathBase: 
+Path: /Account/Login
+2025-07-29 22:38:53.481 +03:00 [INF] Executing endpoint 'ContactsManager.UI.Controllers.AccountController.Login (ContactsManager.UI)'
+2025-07-29 22:38:53.483 +03:00 [INF] Route matched with {action = "Login", controller = "Account"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Login() on controller ContactsManager.UI.Controllers.AccountController (ContactsManager.UI).
+2025-07-29 22:38:53.497 +03:00 [INF] Executing ViewResult, running view Login.
+2025-07-29 22:38:53.506 +03:00 [INF] Executed ViewResult - view Login executed in 9.3593ms.
+2025-07-29 22:38:53.508 +03:00 [INF] Executed action ContactsManager.UI.Controllers.AccountController.Login (ContactsManager.UI) in 22.0966ms
+2025-07-29 22:38:53.509 +03:00 [INF] Executed endpoint 'ContactsManager.UI.Controllers.AccountController.Login (ContactsManager.UI)'
+2025-07-29 22:38:53.510 +03:00 [INF] HTTP GET /Account/Login responded 200 in 30.2187 ms
+2025-07-29 22:38:53.511 +03:00 [INF] Response:
+StatusCode: 200
+Content-Type: text/html; charset=utf-8
+Date: Tue, 29 Jul 2025 19:38:53 GMT
+Server: Kestrel
+Cache-Control: [Redacted]
+Pragma: [Redacted]
+Transfer-Encoding: chunked
+X-Global-Filter: [Redacted]
+2025-07-29 22:38:53.513 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5135/Account/Login?ReturnUrl=%2Ffont-awesome%2Fjs%2Ffontawesome.min.js - 200 null text/html; charset=utf-8 39.49ms
+2025-07-29 22:38:53.761 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5135/_vs/browserLink - 200 null text/javascript; charset=UTF-8 347.2133ms
+2025-07-29 22:38:55.142 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5135/Account/Register - null null
+2025-07-29 22:38:55.148 +03:00 [INF] Request:
+Protocol: HTTP/1.1
+Method: GET
+Scheme: http
+PathBase: 
+Path: /Account/Register
+2025-07-29 22:38:55.149 +03:00 [INF] Executing endpoint 'ContactsManager.UI.Controllers.AccountController.Register (ContactsManager.UI)'
+2025-07-29 22:38:55.152 +03:00 [INF] Route matched with {action = "Register", controller = "Account"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Register() on controller ContactsManager.UI.Controllers.AccountController (ContactsManager.UI).
+2025-07-29 22:38:55.166 +03:00 [INF] Executing ViewResult, running view Register.
+2025-07-29 22:38:55.202 +03:00 [INF] Executed ViewResult - view Register executed in 36.3501ms.
+2025-07-29 22:38:55.204 +03:00 [INF] Executed action ContactsManager.UI.Controllers.AccountController.Register (ContactsManager.UI) in 50.2997ms
+2025-07-29 22:38:55.206 +03:00 [INF] Executed endpoint 'ContactsManager.UI.Controllers.AccountController.Register (ContactsManager.UI)'
+2025-07-29 22:38:55.207 +03:00 [INF] HTTP GET /Account/Register responded 200 in 58.5093 ms
+2025-07-29 22:38:55.219 +03:00 [INF] Response:
+StatusCode: 200
+Content-Type: text/html; charset=utf-8
+Date: Tue, 29 Jul 2025 19:38:54 GMT
+Server: Kestrel
+Cache-Control: [Redacted]
+Pragma: [Redacted]
+Transfer-Encoding: chunked
+X-Global-Filter: [Redacted]
+2025-07-29 22:38:55.225 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5135/Account/Register - 200 null text/html; charset=utf-8 82.4168ms
+2025-07-29 22:38:55.257 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5135/font-awesome/js/fontawesome.min.js - null null
+2025-07-29 22:38:55.260 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5135/_vs/browserLink - null null
+2025-07-29 22:38:55.260 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5135/_framework/aspnetcore-browser-refresh.js - null null
+2025-07-29 22:38:55.263 +03:00 [INF] Request:
+Protocol: HTTP/1.1
+Method: GET
+Scheme: http
+PathBase: 
+Path: /font-awesome/js/fontawesome.min.js
+2025-07-29 22:38:55.271 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5135/_framework/aspnetcore-browser-refresh.js - 200 16521 application/javascript; charset=utf-8 11.2518ms
+2025-07-29 22:38:55.274 +03:00 [INF] Authorization failed. These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user.
+2025-07-29 22:38:55.275 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5135/_vs/browserLink - 200 null text/javascript; charset=UTF-8 14.8687ms
+2025-07-29 22:38:55.278 +03:00 [INF] AuthenticationScheme: Identity.Application was challenged.
+2025-07-29 22:38:55.282 +03:00 [INF] HTTP GET /font-awesome/js/fontawesome.min.js responded 302 in 10.3028 ms
+2025-07-29 22:38:55.284 +03:00 [INF] Response:
+StatusCode: 302
+Location: http://localhost:5135/Account/Login?ReturnUrl=%2Ffont-awesome%2Fjs%2Ffontawesome.min.js
+2025-07-29 22:38:55.285 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5135/font-awesome/js/fontawesome.min.js - 302 0 null 28.1252ms
+2025-07-29 22:38:55.289 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5135/Account/Login?ReturnUrl=%2Ffont-awesome%2Fjs%2Ffontawesome.min.js - null null
+2025-07-29 22:38:55.291 +03:00 [INF] Request:
+Protocol: HTTP/1.1
+Method: GET
+Scheme: http
+PathBase: 
+Path: /Account/Login
+2025-07-29 22:38:55.292 +03:00 [INF] Executing endpoint 'ContactsManager.UI.Controllers.AccountController.Login (ContactsManager.UI)'
+2025-07-29 22:38:55.294 +03:00 [INF] Route matched with {action = "Login", controller = "Account"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Login() on controller ContactsManager.UI.Controllers.AccountController (ContactsManager.UI).
+2025-07-29 22:38:55.296 +03:00 [INF] Executing ViewResult, running view Login.
+2025-07-29 22:38:55.299 +03:00 [INF] Executed ViewResult - view Login executed in 2.838ms.
+2025-07-29 22:38:55.301 +03:00 [INF] Executed action ContactsManager.UI.Controllers.AccountController.Login (ContactsManager.UI) in 5.4283ms
+2025-07-29 22:38:55.302 +03:00 [INF] Executed endpoint 'ContactsManager.UI.Controllers.AccountController.Login (ContactsManager.UI)'
+2025-07-29 22:38:55.304 +03:00 [INF] HTTP GET /Account/Login responded 200 in 11.8233 ms
+2025-07-29 22:38:55.305 +03:00 [INF] Response:
+StatusCode: 200
+Content-Type: text/html; charset=utf-8
+Date: Tue, 29 Jul 2025 19:38:54 GMT
+Server: Kestrel
+Cache-Control: [Redacted]
+Pragma: [Redacted]
+Transfer-Encoding: chunked
+X-Global-Filter: [Redacted]
+2025-07-29 22:38:55.306 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5135/Account/Login?ReturnUrl=%2Ffont-awesome%2Fjs%2Ffontawesome.min.js - 200 null text/html; charset=utf-8 16.5399ms
+2025-07-29 22:38:58.669 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5135/Account/IsEmailAlreadyRegistered?Email=mizo%40yahoo.com - null null
+2025-07-29 22:38:58.671 +03:00 [INF] Request:
+Protocol: HTTP/1.1
+Method: GET
+Scheme: http
+PathBase: 
+Path: /Account/IsEmailAlreadyRegistered
+2025-07-29 22:38:58.672 +03:00 [INF] Executing endpoint 'ContactsManager.UI.Controllers.AccountController.IsEmailAlreadyRegistered (ContactsManager.UI)'
+2025-07-29 22:38:58.683 +03:00 [INF] Route matched with {action = "IsEmailAlreadyRegistered", controller = "Account"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] IsEmailAlreadyRegistered(System.String) on controller ContactsManager.UI.Controllers.AccountController (ContactsManager.UI).
+2025-07-29 22:39:19.371 +03:00 [INF] Executed DbCommand (32ms) [Parameters=[@__normalizedEmail_0='?' (Size = 256)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(2) [a].[Id], [a].[AccessFailedCount], [a].[ConcurrencyStamp], [a].[Email], [a].[EmailConfirmed], [a].[LockoutEnabled], [a].[LockoutEnd], [a].[NormalizedEmail], [a].[NormalizedUserName], [a].[PasswordHash], [a].[PersonName], [a].[PhoneNumber], [a].[PhoneNumberConfirmed], [a].[SecurityStamp], [a].[TwoFactorEnabled], [a].[UserName]
+FROM [AspNetUsers] AS [a]
+WHERE [a].[NormalizedEmail] = @__normalizedEmail_0
+2025-07-29 22:39:19.449 +03:00 [INF] Executing JsonResult, writing value of type 'System.Boolean'.
+2025-07-29 22:39:19.454 +03:00 [INF] Executed action ContactsManager.UI.Controllers.AccountController.IsEmailAlreadyRegistered (ContactsManager.UI) in 20769.2025ms
+2025-07-29 22:39:19.455 +03:00 [INF] Executed endpoint 'ContactsManager.UI.Controllers.AccountController.IsEmailAlreadyRegistered (ContactsManager.UI)'
+2025-07-29 22:39:19.456 +03:00 [INF] HTTP GET /Account/IsEmailAlreadyRegistered responded 200 in 20784.7305 ms
+2025-07-29 22:39:19.458 +03:00 [INF] Response:
+StatusCode: 200
+Content-Type: application/json; charset=utf-8
+Date: Tue, 29 Jul 2025 19:39:18 GMT
+Server: Kestrel
+Transfer-Encoding: chunked
+X-Global-Filter: [Redacted]
+2025-07-29 22:39:19.462 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5135/Account/IsEmailAlreadyRegistered?Email=mizo%40yahoo.com - 200 null application/json; charset=utf-8 20793.2731ms
+2025-07-29 22:39:47.266 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5135/.well-known/appspecific/com.chrome.devtools.json - null null
+2025-07-29 22:39:47.269 +03:00 [INF] Request:
+Protocol: HTTP/1.1
+Method: GET
+Scheme: http
+PathBase: 
+Path: /.well-known/appspecific/com.chrome.devtools.json
+2025-07-29 22:39:47.270 +03:00 [INF] Authorization failed. These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user.
+2025-07-29 22:39:47.272 +03:00 [INF] AuthenticationScheme: Identity.Application was challenged.
+2025-07-29 22:39:47.273 +03:00 [INF] HTTP GET /.well-known/appspecific/com.chrome.devtools.json responded 302 in 3.1257 ms
+2025-07-29 22:39:47.276 +03:00 [INF] Response:
+StatusCode: 302
+Location: http://localhost:5135/Account/Login?ReturnUrl=%2F.well-known%2Fappspecific%2Fcom.chrome.devtools.json
+2025-07-29 22:39:47.277 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5135/.well-known/appspecific/com.chrome.devtools.json - 302 0 null 11.5034ms
+2025-07-29 22:39:47.281 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5135/Account/Login?ReturnUrl=%2F.well-known%2Fappspecific%2Fcom.chrome.devtools.json - null null
+2025-07-29 22:39:47.284 +03:00 [INF] Request:
+Protocol: HTTP/1.1
+Method: GET
+Scheme: http
+PathBase: 
+Path: /Account/Login
+2025-07-29 22:39:47.286 +03:00 [INF] Executing endpoint 'ContactsManager.UI.Controllers.AccountController.Login (ContactsManager.UI)'
+2025-07-29 22:39:47.287 +03:00 [INF] Route matched with {action = "Login", controller = "Account"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Login() on controller ContactsManager.UI.Controllers.AccountController (ContactsManager.UI).
+2025-07-29 22:39:47.291 +03:00 [INF] Executing ViewResult, running view Login.
+2025-07-29 22:39:47.296 +03:00 [INF] Executed ViewResult - view Login executed in 5.0947ms.
+2025-07-29 22:39:47.298 +03:00 [INF] Executed action ContactsManager.UI.Controllers.AccountController.Login (ContactsManager.UI) in 8.3395ms
+2025-07-29 22:39:47.299 +03:00 [INF] Executed endpoint 'ContactsManager.UI.Controllers.AccountController.Login (ContactsManager.UI)'
+2025-07-29 22:39:47.300 +03:00 [INF] HTTP GET /Account/Login responded 200 in 14.6416 ms
+2025-07-29 22:39:47.302 +03:00 [INF] Response:
+StatusCode: 200
+Content-Type: text/html; charset=utf-8
+Date: Tue, 29 Jul 2025 19:39:47 GMT
+Server: Kestrel
+Cache-Control: [Redacted]
+Pragma: [Redacted]
+Transfer-Encoding: chunked
+X-Global-Filter: [Redacted]
+2025-07-29 22:39:47.303 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5135/Account/Login?ReturnUrl=%2F.well-known%2Fappspecific%2Fcom.chrome.devtools.json - 200 null text/html; charset=utf-8 21.9362ms
+2025-07-29 22:39:59.949 +03:00 [INF] Request starting HTTP/1.1 POST http://localhost:5135/Account/Register - application/x-www-form-urlencoded 292
+2025-07-29 22:39:59.953 +03:00 [INF] Request:
+Protocol: HTTP/1.1
+Method: POST
+Scheme: http
+PathBase: 
+Path: /Account/Register
+2025-07-29 22:39:59.954 +03:00 [INF] Executing endpoint 'ContactsManager.UI.Controllers.AccountController.Register (ContactsManager.UI)'
+2025-07-29 22:39:59.963 +03:00 [INF] Route matched with {action = "Register", controller = "Account"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Register(ContactsManager.Core.DTO.RegisterDTO) on controller ContactsManager.UI.Controllers.AccountController (ContactsManager.UI).
+2025-07-29 22:40:00.100 +03:00 [INF] Executed DbCommand (4ms) [Parameters=[@__normalizedUserName_0='?' (Size = 256)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [a].[Id], [a].[AccessFailedCount], [a].[ConcurrencyStamp], [a].[Email], [a].[EmailConfirmed], [a].[LockoutEnabled], [a].[LockoutEnd], [a].[NormalizedEmail], [a].[NormalizedUserName], [a].[PasswordHash], [a].[PersonName], [a].[PhoneNumber], [a].[PhoneNumberConfirmed], [a].[SecurityStamp], [a].[TwoFactorEnabled], [a].[UserName]
+FROM [AspNetUsers] AS [a]
+WHERE [a].[NormalizedUserName] = @__normalizedUserName_0
+2025-07-29 22:40:00.108 +03:00 [INF] Executing ViewResult, running view Register.
+2025-07-29 22:40:00.113 +03:00 [INF] Executed ViewResult - view Register executed in 4.466ms.
+2025-07-29 22:40:00.114 +03:00 [INF] Executed action ContactsManager.UI.Controllers.AccountController.Register (ContactsManager.UI) in 149.4148ms
+2025-07-29 22:40:00.114 +03:00 [INF] Executed endpoint 'ContactsManager.UI.Controllers.AccountController.Register (ContactsManager.UI)'
+2025-07-29 22:40:00.115 +03:00 [INF] HTTP POST /Account/Register responded 200 in 161.3805 ms
+2025-07-29 22:40:00.117 +03:00 [INF] Response:
+StatusCode: 200
+Content-Type: text/html; charset=utf-8
+Date: Tue, 29 Jul 2025 19:39:59 GMT
+Server: Kestrel
+Cache-Control: [Redacted]
+Pragma: [Redacted]
+Transfer-Encoding: chunked
+X-Global-Filter: [Redacted]
+2025-07-29 22:40:00.118 +03:00 [INF] Request finished HTTP/1.1 POST http://localhost:5135/Account/Register - 200 null text/html; charset=utf-8 168.914ms
+2025-07-29 22:40:00.140 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5135/.well-known/appspecific/com.chrome.devtools.json - null null
+2025-07-29 22:40:00.142 +03:00 [INF] Request:
+Protocol: HTTP/1.1
+Method: GET
+Scheme: http
+PathBase: 
+Path: /.well-known/appspecific/com.chrome.devtools.json
+2025-07-29 22:40:00.143 +03:00 [INF] Authorization failed. These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user.
+2025-07-29 22:40:00.144 +03:00 [INF] AuthenticationScheme: Identity.Application was challenged.
+2025-07-29 22:40:00.145 +03:00 [INF] HTTP GET /.well-known/appspecific/com.chrome.devtools.json responded 302 in 2.2797 ms
+2025-07-29 22:40:00.145 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5135/_framework/aspnetcore-browser-refresh.js - null null
+2025-07-29 22:40:00.146 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5135/font-awesome/js/fontawesome.min.js - null null
+2025-07-29 22:40:00.149 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5135/_vs/browserLink - null null
+2025-07-29 22:40:00.157 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5135/_framework/aspnetcore-browser-refresh.js - 200 16521 application/javascript; charset=utf-8 11.2415ms
+2025-07-29 22:40:00.166 +03:00 [INF] Request:
+Protocol: HTTP/1.1
+Method: GET
+Scheme: http
+PathBase: 
+Path: /font-awesome/js/fontawesome.min.js
+2025-07-29 22:40:00.147 +03:00 [INF] Response:
+StatusCode: 302
+Location: http://localhost:5135/Account/Login?ReturnUrl=%2F.well-known%2Fappspecific%2Fcom.chrome.devtools.json
+2025-07-29 22:40:00.185 +03:00 [INF] Authorization failed. These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user.
+2025-07-29 22:40:00.185 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5135/.well-known/appspecific/com.chrome.devtools.json - 302 0 null 44.9484ms
+2025-07-29 22:40:00.186 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5135/_vs/browserLink - 200 null text/javascript; charset=UTF-8 38.1017ms
+2025-07-29 22:40:00.187 +03:00 [INF] AuthenticationScheme: Identity.Application was challenged.
+2025-07-29 22:40:00.193 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5135/Account/Login?ReturnUrl=%2F.well-known%2Fappspecific%2Fcom.chrome.devtools.json - null null
+2025-07-29 22:40:00.194 +03:00 [INF] HTTP GET /font-awesome/js/fontawesome.min.js responded 302 in 12.3265 ms
+2025-07-29 22:40:00.195 +03:00 [INF] Request:
+Protocol: HTTP/1.1
+Method: GET
+Scheme: http
+PathBase: 
+Path: /Account/Login
+2025-07-29 22:40:00.197 +03:00 [INF] Response:
+StatusCode: 302
+Location: http://localhost:5135/Account/Login?ReturnUrl=%2Ffont-awesome%2Fjs%2Ffontawesome.min.js
+2025-07-29 22:40:00.198 +03:00 [INF] Executing endpoint 'ContactsManager.UI.Controllers.AccountController.Login (ContactsManager.UI)'
+2025-07-29 22:40:00.198 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5135/font-awesome/js/fontawesome.min.js - 302 0 null 52.6525ms
+2025-07-29 22:40:00.200 +03:00 [INF] Route matched with {action = "Login", controller = "Account"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Login() on controller ContactsManager.UI.Controllers.AccountController (ContactsManager.UI).
+2025-07-29 22:40:00.202 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5135/Account/Login?ReturnUrl=%2Ffont-awesome%2Fjs%2Ffontawesome.min.js - null null
+2025-07-29 22:40:00.203 +03:00 [INF] Executing ViewResult, running view Login.
+2025-07-29 22:40:00.205 +03:00 [INF] Request:
+Protocol: HTTP/1.1
+Method: GET
+Scheme: http
+PathBase: 
+Path: /Account/Login
+2025-07-29 22:40:00.207 +03:00 [INF] Executing endpoint 'ContactsManager.UI.Controllers.AccountController.Login (ContactsManager.UI)'
+2025-07-29 22:40:00.208 +03:00 [INF] Executed ViewResult - view Login executed in 4.3874ms.
+2025-07-29 22:40:00.208 +03:00 [INF] Route matched with {action = "Login", controller = "Account"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Login() on controller ContactsManager.UI.Controllers.AccountController (ContactsManager.UI).
+2025-07-29 22:40:00.209 +03:00 [INF] Executed action ContactsManager.UI.Controllers.AccountController.Login (ContactsManager.UI) in 6.3601ms
+2025-07-29 22:40:00.211 +03:00 [INF] Executing ViewResult, running view Login.
+2025-07-29 22:40:00.212 +03:00 [INF] Executed endpoint 'ContactsManager.UI.Controllers.AccountController.Login (ContactsManager.UI)'
+2025-07-29 22:40:00.214 +03:00 [INF] HTTP GET /Account/Login responded 200 in 16.6559 ms
+2025-07-29 22:40:00.215 +03:00 [INF] Executed ViewResult - view Login executed in 4.0806ms.
+2025-07-29 22:40:00.216 +03:00 [INF] Response:
+StatusCode: 200
+Content-Type: text/html; charset=utf-8
+Date: Tue, 29 Jul 2025 19:40:00 GMT
+Server: Kestrel
+Cache-Control: [Redacted]
+Pragma: [Redacted]
+Transfer-Encoding: chunked
+X-Global-Filter: [Redacted]
+2025-07-29 22:40:00.218 +03:00 [INF] Executed action ContactsManager.UI.Controllers.AccountController.Login (ContactsManager.UI) in 7.1284ms
+2025-07-29 22:40:00.219 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5135/Account/Login?ReturnUrl=%2F.well-known%2Fappspecific%2Fcom.chrome.devtools.json - 200 null text/html; charset=utf-8 26.0141ms
+2025-07-29 22:40:00.220 +03:00 [INF] Executed endpoint 'ContactsManager.UI.Controllers.AccountController.Login (ContactsManager.UI)'
+2025-07-29 22:40:00.224 +03:00 [INF] HTTP GET /Account/Login responded 200 in 16.6553 ms
+2025-07-29 22:40:00.225 +03:00 [INF] Response:
+StatusCode: 200
+Content-Type: text/html; charset=utf-8
+Date: Tue, 29 Jul 2025 19:40:00 GMT
+Server: Kestrel
+Cache-Control: [Redacted]
+Pragma: [Redacted]
+Transfer-Encoding: chunked
+X-Global-Filter: [Redacted]
+2025-07-29 22:40:00.226 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5135/Account/Login?ReturnUrl=%2Ffont-awesome%2Fjs%2Ffontawesome.min.js - 200 null text/html; charset=utf-8 23.9345ms
+2025-07-29 22:41:07.826 +03:00 [INF] User profile is available. Using 'C:\Users\moham\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-07-29 22:41:07.978 +03:00 [INF] Now listening on: http://localhost:5135
+2025-07-29 22:41:08.016 +03:00 [INF] Application started. Press Ctrl+C to shut down.
+2025-07-29 22:41:08.017 +03:00 [INF] Hosting environment: Development
+2025-07-29 22:41:08.018 +03:00 [INF] Content root path: C:\Users\moham\source\repos\ContactsManagerSolution\ContactsManager.UI
+2025-07-29 22:41:08.645 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5135/ - null null
+2025-07-29 22:41:08.724 +03:00 [INF] Request:
+Protocol: HTTP/1.1
+Method: GET
+Scheme: http
+PathBase: 
+Path: /
+2025-07-29 22:41:08.787 +03:00 [INF] Authorization failed. These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user.
+2025-07-29 22:41:08.805 +03:00 [INF] AuthenticationScheme: Identity.Application was challenged.
+2025-07-29 22:41:08.810 +03:00 [INF] HTTP GET / responded 302 in 79.8763 ms
+2025-07-29 22:41:08.816 +03:00 [INF] Response:
+StatusCode: 302
+Location: http://localhost:5135/Account/Login?ReturnUrl=%2F
+2025-07-29 22:41:08.824 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5135/ - 302 0 null 190.8732ms
+2025-07-29 22:41:08.831 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5135/Account/Login?ReturnUrl=%2F - null null
+2025-07-29 22:41:08.843 +03:00 [INF] Request:
+Protocol: HTTP/1.1
+Method: GET
+Scheme: http
+PathBase: 
+Path: /Account/Login
+2025-07-29 22:41:08.857 +03:00 [INF] Executing endpoint 'ContactsManager.UI.Controllers.AccountController.Login (ContactsManager.UI)'
+2025-07-29 22:41:08.892 +03:00 [INF] Route matched with {action = "Login", controller = "Account"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Login() on controller ContactsManager.UI.Controllers.AccountController (ContactsManager.UI).
+2025-07-29 22:41:09.017 +03:00 [INF] Executing ViewResult, running view Login.
+2025-07-29 22:41:09.177 +03:00 [INF] Executed ViewResult - view Login executed in 162.0239ms.
+2025-07-29 22:41:09.180 +03:00 [INF] Executed action ContactsManager.UI.Controllers.AccountController.Login (ContactsManager.UI) in 284.7361ms
+2025-07-29 22:41:09.182 +03:00 [INF] Executed endpoint 'ContactsManager.UI.Controllers.AccountController.Login (ContactsManager.UI)'
+2025-07-29 22:41:09.184 +03:00 [INF] HTTP GET /Account/Login responded 200 in 339.1524 ms
+2025-07-29 22:41:09.186 +03:00 [INF] Response:
+StatusCode: 200
+Content-Type: text/html; charset=utf-8
+Date: Tue, 29 Jul 2025 19:41:08 GMT
+Server: Kestrel
+Cache-Control: [Redacted]
+Pragma: [Redacted]
+Set-Cookie: [Redacted]
+Transfer-Encoding: chunked
+X-Global-Filter: [Redacted]
+X-Frame-Options: [Redacted]
+2025-07-29 22:41:09.192 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5135/Account/Login?ReturnUrl=%2F - 200 null text/html; charset=utf-8 361.9066ms
+2025-07-29 22:41:09.217 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5135/_framework/aspnetcore-browser-refresh.js - null null
+2025-07-29 22:41:09.218 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5135/font-awesome/js/fontawesome.min.js - null null
+2025-07-29 22:41:09.226 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5135/_framework/aspnetcore-browser-refresh.js - 200 16521 application/javascript; charset=utf-8 8.8991ms
+2025-07-29 22:41:09.220 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5135/_vs/browserLink - null null
+2025-07-29 22:41:09.226 +03:00 [INF] Request:
+Protocol: HTTP/1.1
+Method: GET
+Scheme: http
+PathBase: 
+Path: /font-awesome/js/fontawesome.min.js
+2025-07-29 22:41:09.243 +03:00 [INF] Authorization failed. These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user.
+2025-07-29 22:41:09.252 +03:00 [INF] AuthenticationScheme: Identity.Application was challenged.
+2025-07-29 22:41:09.254 +03:00 [INF] HTTP GET /font-awesome/js/fontawesome.min.js responded 302 in 18.7031 ms
+2025-07-29 22:41:09.258 +03:00 [INF] Response:
+StatusCode: 302
+Location: http://localhost:5135/Account/Login?ReturnUrl=%2Ffont-awesome%2Fjs%2Ffontawesome.min.js
+2025-07-29 22:41:09.260 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5135/font-awesome/js/fontawesome.min.js - 302 0 null 42.4471ms
+2025-07-29 22:41:09.270 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5135/Account/Login?ReturnUrl=%2Ffont-awesome%2Fjs%2Ffontawesome.min.js - null null
+2025-07-29 22:41:09.274 +03:00 [INF] Request:
+Protocol: HTTP/1.1
+Method: GET
+Scheme: http
+PathBase: 
+Path: /Account/Login
+2025-07-29 22:41:09.276 +03:00 [INF] Executing endpoint 'ContactsManager.UI.Controllers.AccountController.Login (ContactsManager.UI)'
+2025-07-29 22:41:09.279 +03:00 [INF] Route matched with {action = "Login", controller = "Account"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Login() on controller ContactsManager.UI.Controllers.AccountController (ContactsManager.UI).
+2025-07-29 22:41:09.284 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5135/_vs/browserLink - 200 null text/javascript; charset=UTF-8 64.3855ms
+2025-07-29 22:41:09.293 +03:00 [INF] Executing ViewResult, running view Login.
+2025-07-29 22:41:09.303 +03:00 [INF] Executed ViewResult - view Login executed in 9.7481ms.
+2025-07-29 22:41:09.305 +03:00 [INF] Executed action ContactsManager.UI.Controllers.AccountController.Login (ContactsManager.UI) in 23.782ms
+2025-07-29 22:41:09.306 +03:00 [INF] Executed endpoint 'ContactsManager.UI.Controllers.AccountController.Login (ContactsManager.UI)'
+2025-07-29 22:41:09.308 +03:00 [INF] HTTP GET /Account/Login responded 200 in 32.5974 ms
+2025-07-29 22:41:09.311 +03:00 [INF] Response:
+StatusCode: 200
+Content-Type: text/html; charset=utf-8
+Date: Tue, 29 Jul 2025 19:41:08 GMT
+Server: Kestrel
+Cache-Control: [Redacted]
+Pragma: [Redacted]
+Transfer-Encoding: chunked
+X-Global-Filter: [Redacted]
+2025-07-29 22:41:09.312 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5135/Account/Login?ReturnUrl=%2Ffont-awesome%2Fjs%2Ffontawesome.min.js - 200 null text/html; charset=utf-8 42.6182ms
+2025-07-29 22:41:10.468 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5135/Account/Register - null null
+2025-07-29 22:41:10.472 +03:00 [INF] Request:
+Protocol: HTTP/1.1
+Method: GET
+Scheme: http
+PathBase: 
+Path: /Account/Register
+2025-07-29 22:41:10.474 +03:00 [INF] Executing endpoint 'ContactsManager.UI.Controllers.AccountController.Register (ContactsManager.UI)'
+2025-07-29 22:41:10.477 +03:00 [INF] Route matched with {action = "Register", controller = "Account"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Register() on controller ContactsManager.UI.Controllers.AccountController (ContactsManager.UI).
+2025-07-29 22:41:10.490 +03:00 [INF] Executing ViewResult, running view Register.
+2025-07-29 22:41:10.530 +03:00 [INF] Executed ViewResult - view Register executed in 40.2159ms.
+2025-07-29 22:41:10.533 +03:00 [INF] Executed action ContactsManager.UI.Controllers.AccountController.Register (ContactsManager.UI) in 54.865ms
+2025-07-29 22:41:10.536 +03:00 [INF] Executed endpoint 'ContactsManager.UI.Controllers.AccountController.Register (ContactsManager.UI)'
+2025-07-29 22:41:10.538 +03:00 [INF] HTTP GET /Account/Register responded 200 in 64.4071 ms
+2025-07-29 22:41:10.541 +03:00 [INF] Response:
+StatusCode: 200
+Content-Type: text/html; charset=utf-8
+Date: Tue, 29 Jul 2025 19:41:09 GMT
+Server: Kestrel
+Cache-Control: [Redacted]
+Pragma: [Redacted]
+Transfer-Encoding: chunked
+X-Global-Filter: [Redacted]
+2025-07-29 22:41:10.545 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5135/Account/Register - 200 null text/html; charset=utf-8 77.1361ms
+2025-07-29 22:41:10.584 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5135/font-awesome/js/fontawesome.min.js - null null
+2025-07-29 22:41:10.585 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5135/_vs/browserLink - null null
+2025-07-29 22:41:10.586 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5135/_framework/aspnetcore-browser-refresh.js - null null
+2025-07-29 22:41:10.588 +03:00 [INF] Request:
+Protocol: HTTP/1.1
+Method: GET
+Scheme: http
+PathBase: 
+Path: /font-awesome/js/fontawesome.min.js
+2025-07-29 22:41:10.604 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5135/_framework/aspnetcore-browser-refresh.js - 200 16521 application/javascript; charset=utf-8 18.4291ms
+2025-07-29 22:41:10.608 +03:00 [INF] Authorization failed. These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user.
+2025-07-29 22:41:10.615 +03:00 [INF] AuthenticationScheme: Identity.Application was challenged.
+2025-07-29 22:41:10.617 +03:00 [INF] HTTP GET /font-awesome/js/fontawesome.min.js responded 302 in 10.3003 ms
+2025-07-29 22:41:10.622 +03:00 [INF] Response:
+StatusCode: 302
+Location: http://localhost:5135/Account/Login?ReturnUrl=%2Ffont-awesome%2Fjs%2Ffontawesome.min.js
+2025-07-29 22:41:10.624 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5135/font-awesome/js/fontawesome.min.js - 302 0 null 39.6914ms
+2025-07-29 22:41:10.629 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5135/Account/Login?ReturnUrl=%2Ffont-awesome%2Fjs%2Ffontawesome.min.js - null null
+2025-07-29 22:41:10.633 +03:00 [INF] Request:
+Protocol: HTTP/1.1
+Method: GET
+Scheme: http
+PathBase: 
+Path: /Account/Login
+2025-07-29 22:41:10.634 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5135/_vs/browserLink - 200 null text/javascript; charset=UTF-8 48.8258ms
+2025-07-29 22:41:10.635 +03:00 [INF] Executing endpoint 'ContactsManager.UI.Controllers.AccountController.Login (ContactsManager.UI)'
+2025-07-29 22:41:10.639 +03:00 [INF] Route matched with {action = "Login", controller = "Account"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Login() on controller ContactsManager.UI.Controllers.AccountController (ContactsManager.UI).
+2025-07-29 22:41:10.643 +03:00 [INF] Executing ViewResult, running view Login.
+2025-07-29 22:41:10.646 +03:00 [INF] Executed ViewResult - view Login executed in 3.2134ms.
+2025-07-29 22:41:10.648 +03:00 [INF] Executed action ContactsManager.UI.Controllers.AccountController.Login (ContactsManager.UI) in 6.2373ms
+2025-07-29 22:41:10.650 +03:00 [INF] Executed endpoint 'ContactsManager.UI.Controllers.AccountController.Login (ContactsManager.UI)'
+2025-07-29 22:41:10.651 +03:00 [INF] HTTP GET /Account/Login responded 200 in 16.7563 ms
+2025-07-29 22:41:10.653 +03:00 [INF] Response:
+StatusCode: 200
+Content-Type: text/html; charset=utf-8
+Date: Tue, 29 Jul 2025 19:41:09 GMT
+Server: Kestrel
+Cache-Control: [Redacted]
+Pragma: [Redacted]
+Transfer-Encoding: chunked
+X-Global-Filter: [Redacted]
+2025-07-29 22:41:10.654 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5135/Account/Login?ReturnUrl=%2Ffont-awesome%2Fjs%2Ffontawesome.min.js - 200 null text/html; charset=utf-8 24.6519ms
+2025-07-29 22:41:14.144 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5135/Account/IsEmailAlreadyRegistered?Email=mizo%40yahoo.com - null null
+2025-07-29 22:41:14.147 +03:00 [INF] Request:
+Protocol: HTTP/1.1
+Method: GET
+Scheme: http
+PathBase: 
+Path: /Account/IsEmailAlreadyRegistered
+2025-07-29 22:41:14.148 +03:00 [INF] Executing endpoint 'ContactsManager.UI.Controllers.AccountController.IsEmailAlreadyRegistered (ContactsManager.UI)'
+2025-07-29 22:41:14.159 +03:00 [INF] Route matched with {action = "IsEmailAlreadyRegistered", controller = "Account"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] IsEmailAlreadyRegistered(System.String) on controller ContactsManager.UI.Controllers.AccountController (ContactsManager.UI).
+2025-07-29 22:41:20.602 +03:00 [INF] Executed DbCommand (23ms) [Parameters=[@__normalizedEmail_0='?' (Size = 256)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(2) [a].[Id], [a].[AccessFailedCount], [a].[ConcurrencyStamp], [a].[Email], [a].[EmailConfirmed], [a].[LockoutEnabled], [a].[LockoutEnd], [a].[NormalizedEmail], [a].[NormalizedUserName], [a].[PasswordHash], [a].[PersonName], [a].[PhoneNumber], [a].[PhoneNumberConfirmed], [a].[SecurityStamp], [a].[TwoFactorEnabled], [a].[UserName]
+FROM [AspNetUsers] AS [a]
+WHERE [a].[NormalizedEmail] = @__normalizedEmail_0
+2025-07-29 22:41:36.116 +03:00 [INF] Executing JsonResult, writing value of type 'System.Boolean'.
+2025-07-29 22:41:36.120 +03:00 [INF] Executed action ContactsManager.UI.Controllers.AccountController.IsEmailAlreadyRegistered (ContactsManager.UI) in 21959.8697ms
+2025-07-29 22:41:36.122 +03:00 [INF] Executed endpoint 'ContactsManager.UI.Controllers.AccountController.IsEmailAlreadyRegistered (ContactsManager.UI)'
+2025-07-29 22:41:36.124 +03:00 [INF] HTTP GET /Account/IsEmailAlreadyRegistered responded 200 in 21975.5677 ms
+2025-07-29 22:41:36.125 +03:00 [INF] Response:
+StatusCode: 200
+Content-Type: application/json; charset=utf-8
+Date: Tue, 29 Jul 2025 19:41:35 GMT
+Server: Kestrel
+Transfer-Encoding: chunked
+X-Global-Filter: [Redacted]
+2025-07-29 22:41:36.130 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5135/Account/IsEmailAlreadyRegistered?Email=mizo%40yahoo.com - 200 null application/json; charset=utf-8 21986.0264ms

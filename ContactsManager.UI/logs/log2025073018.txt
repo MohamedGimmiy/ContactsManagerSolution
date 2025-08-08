@@ -1,0 +1,382 @@
+2025-07-30 18:10:04.823 +03:00 [INF] User profile is available. Using 'C:\Users\moham\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-07-30 18:10:04.991 +03:00 [INF] Now listening on: https://localhost:5135
+2025-07-30 18:10:05.015 +03:00 [INF] Application started. Press Ctrl+C to shut down.
+2025-07-30 18:10:05.017 +03:00 [INF] Hosting environment: Development
+2025-07-30 18:10:05.018 +03:00 [INF] Content root path: C:\Users\moham\source\repos\ContactsManagerSolution\ContactsManager.UI
+2025-07-30 18:10:05.527 +03:00 [INF] Request starting HTTP/2 GET https://localhost:5135/ - null null
+2025-07-30 18:10:05.619 +03:00 [INF] Request:
+Protocol: HTTP/2
+Method: GET
+Scheme: https
+PathBase: 
+Path: /
+2025-07-30 18:10:05.836 +03:00 [INF] Executing endpoint 'CRUDExample.Controllers.PersonsController.Index (ContactsManager.UI)'
+2025-07-30 18:10:05.863 +03:00 [INF] Route matched with {action = "Index", controller = "Persons", area = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Index(System.String, System.String, System.String, ServiceContracts.Enums.SortedOrderOptions) on controller CRUDExample.Controllers.PersonsController (ContactsManager.UI).
+2025-07-30 18:10:05.879 +03:00 [INF] PersonsListActionFilter.OnActionExecuting method
+2025-07-30 18:10:05.883 +03:00 [INF] Index action of persons controller
+2025-07-30 18:10:05.888 +03:00 [INF] GetFilteredPersons of personsService
+2025-07-30 18:10:07.006 +03:00 [INF] Executed DbCommand (48ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [p].[PersonID], [p].[Address], [p].[CountryID], [p].[DateOfBirth], [p].[Email], [p].[Gender], [p].[PersonName], [p].[ReceiveNewsLetter], [p].[TaxIdentificationNumber], [c].[CountryID], [c].[CountryName]
+FROM [Persons] AS [p]
+LEFT JOIN [Countries] AS [c] ON [p].[CountryID] = [c].[CountryID]
+2025-07-30 18:10:07.096 +03:00 [INF] Time for filtered person from Database completed in 1206.2 ms
+2025-07-30 18:10:07.112 +03:00 [INF] GetSortedPersons of personsService
+2025-07-30 18:10:07.127 +03:00 [INF] PersonsListActionFilter.OnActionExecuted method
+2025-07-30 18:10:07.176 +03:00 [INF] Executing ViewResult, running view Index.
+2025-07-30 18:10:07.343 +03:00 [INF] Executed ViewResult - view Index executed in 171.081ms.
+2025-07-30 18:10:07.349 +03:00 [INF] Executed action CRUDExample.Controllers.PersonsController.Index (ContactsManager.UI) in 1483.6431ms
+2025-07-30 18:10:07.352 +03:00 [INF] Executed endpoint 'CRUDExample.Controllers.PersonsController.Index (ContactsManager.UI)'
+2025-07-30 18:10:07.356 +03:00 [INF] HTTP GET / responded 200 in 1732.0108 ms
+2025-07-30 18:10:07.359 +03:00 [INF] Response:
+StatusCode: 200
+Content-Type: text/html; charset=utf-8
+Date: Wed, 30 Jul 2025 15:10:06 GMT
+Server: Kestrel
+X-Global-Filter: [Redacted]
+X-Custom-Key: [Redacted]
+2025-07-30 18:10:07.371 +03:00 [INF] Request starting HTTP/2 GET https://localhost:5135/font-awesome/js/fontawesome.min.js - null null
+2025-07-30 18:10:07.371 +03:00 [INF] Request starting HTTP/2 GET https://localhost:5135/_vs/browserLink - null null
+2025-07-30 18:10:07.381 +03:00 [INF] Request:
+Protocol: HTTP/2
+Method: GET
+Scheme: https
+PathBase: 
+Path: /font-awesome/js/fontawesome.min.js
+2025-07-30 18:10:07.371 +03:00 [INF] Request starting HTTP/2 GET https://localhost:5135/_framework/aspnetcore-browser-refresh.js - null null
+2025-07-30 18:10:07.390 +03:00 [INF] Request finished HTTP/2 GET https://localhost:5135/ - 200 null text/html; charset=utf-8 1865.8294ms
+2025-07-30 18:10:07.476 +03:00 [INF] Request finished HTTP/2 GET https://localhost:5135/_framework/aspnetcore-browser-refresh.js - 200 16521 application/javascript; charset=utf-8 73.8682ms
+2025-07-30 18:10:07.480 +03:00 [INF] HTTP GET /font-awesome/js/fontawesome.min.js responded 404 in 87.1611 ms
+2025-07-30 18:10:07.483 +03:00 [INF] Response:
+StatusCode: 404
+2025-07-30 18:10:07.484 +03:00 [INF] Request finished HTTP/2 GET https://localhost:5135/font-awesome/js/fontawesome.min.js - 404 0 null 115.2943ms
+2025-07-30 18:10:07.489 +03:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://localhost:5135/font-awesome/js/fontawesome.min.js, Response status code: 404
+2025-07-30 18:10:07.507 +03:00 [INF] Request finished HTTP/2 GET https://localhost:5135/_vs/browserLink - 200 null text/javascript; charset=UTF-8 137.251ms
+2025-07-30 18:10:09.572 +03:00 [INF] Request starting HTTP/2 GET https://localhost:5135/Account/Logout - null null
+2025-07-30 18:10:09.577 +03:00 [INF] Request:
+Protocol: HTTP/2
+Method: GET
+Scheme: https
+PathBase: 
+Path: /Account/Logout
+2025-07-30 18:10:09.590 +03:00 [INF] Executing endpoint 'ContactsManager.UI.Controllers.AccountController.Logout (ContactsManager.UI)'
+2025-07-30 18:10:09.595 +03:00 [INF] Route matched with {action = "Logout", controller = "Account", area = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Logout() on controller ContactsManager.UI.Controllers.AccountController (ContactsManager.UI).
+2025-07-30 18:10:09.601 +03:00 [INF] AuthenticationScheme: Identity.Application signed out.
+2025-07-30 18:10:09.602 +03:00 [INF] AuthenticationScheme: Identity.External signed out.
+2025-07-30 18:10:09.603 +03:00 [INF] AuthenticationScheme: Identity.TwoFactorUserId signed out.
+2025-07-30 18:10:09.605 +03:00 [INF] Executing RedirectResult, redirecting to /persons/index.
+2025-07-30 18:10:09.607 +03:00 [INF] Executed action ContactsManager.UI.Controllers.AccountController.Logout (ContactsManager.UI) in 10.8896ms
+2025-07-30 18:10:09.608 +03:00 [INF] Executed endpoint 'ContactsManager.UI.Controllers.AccountController.Logout (ContactsManager.UI)'
+2025-07-30 18:10:09.608 +03:00 [INF] HTTP GET /Account/Logout responded 302 in 30.9879 ms
+2025-07-30 18:10:09.609 +03:00 [INF] Response:
+StatusCode: 302
+Cache-Control: [Redacted]
+Expires: Thu, 01 Jan 1970 00:00:00 GMT
+Location: /persons/index
+Pragma: [Redacted]
+Set-Cookie: [Redacted]
+X-Global-Filter: [Redacted]
+2025-07-30 18:10:09.610 +03:00 [INF] Request finished HTTP/2 GET https://localhost:5135/Account/Logout - 302 0 null 38.4481ms
+2025-07-30 18:10:09.614 +03:00 [INF] Request starting HTTP/2 GET https://localhost:5135/persons/index - null null
+2025-07-30 18:10:09.617 +03:00 [INF] Request:
+Protocol: HTTP/2
+Method: GET
+Scheme: https
+PathBase: 
+Path: /persons/index
+2025-07-30 18:10:09.619 +03:00 [INF] Authorization failed. These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user.
+2025-07-30 18:10:09.621 +03:00 [INF] AuthenticationScheme: Identity.Application was challenged.
+2025-07-30 18:10:09.622 +03:00 [INF] HTTP GET /persons/index responded 302 in 4.0550 ms
+2025-07-30 18:10:09.623 +03:00 [INF] Response:
+StatusCode: 302
+Location: https://localhost:5135/Account/Login?ReturnUrl=%2Fpersons%2Findex
+2025-07-30 18:10:09.623 +03:00 [INF] Request finished HTTP/2 GET https://localhost:5135/persons/index - 302 0 null 9.3111ms
+2025-07-30 18:10:09.628 +03:00 [INF] Request starting HTTP/2 GET https://localhost:5135/Account/Login?ReturnUrl=%2Fpersons%2Findex - null null
+2025-07-30 18:10:09.631 +03:00 [INF] Request:
+Protocol: HTTP/2
+Method: GET
+Scheme: https
+PathBase: 
+Path: /Account/Login
+2025-07-30 18:10:09.634 +03:00 [INF] Executing endpoint 'ContactsManager.UI.Controllers.AccountController.Login (ContactsManager.UI)'
+2025-07-30 18:10:09.636 +03:00 [INF] Route matched with {action = "Login", controller = "Account", area = ""}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Login() on controller ContactsManager.UI.Controllers.AccountController (ContactsManager.UI).
+2025-07-30 18:10:09.639 +03:00 [INF] Executing ViewResult, running view Login.
+2025-07-30 18:10:09.678 +03:00 [INF] Executed ViewResult - view Login executed in 40.366ms.
+2025-07-30 18:10:09.680 +03:00 [INF] Executed action ContactsManager.UI.Controllers.AccountController.Login (ContactsManager.UI) in 42.7284ms
+2025-07-30 18:10:09.681 +03:00 [INF] Executed endpoint 'ContactsManager.UI.Controllers.AccountController.Login (ContactsManager.UI)'
+2025-07-30 18:10:09.682 +03:00 [INF] HTTP GET /Account/Login responded 200 in 49.6292 ms
+2025-07-30 18:10:09.683 +03:00 [INF] Response:
+StatusCode: 200
+Content-Type: text/html; charset=utf-8
+Date: Wed, 30 Jul 2025 15:10:08 GMT
+Server: Kestrel
+Cache-Control: [Redacted]
+Pragma: [Redacted]
+Set-Cookie: [Redacted]
+X-Global-Filter: [Redacted]
+X-Frame-Options: [Redacted]
+2025-07-30 18:10:09.684 +03:00 [INF] Request finished HTTP/2 GET https://localhost:5135/Account/Login?ReturnUrl=%2Fpersons%2Findex - 200 null text/html; charset=utf-8 56.1403ms
+2025-07-30 18:10:09.709 +03:00 [INF] Request starting HTTP/2 GET https://localhost:5135/font-awesome/js/fontawesome.min.js - null null
+2025-07-30 18:10:09.709 +03:00 [INF] Request starting HTTP/2 GET https://localhost:5135/_framework/aspnetcore-browser-refresh.js - null null
+2025-07-30 18:10:09.710 +03:00 [INF] Request starting HTTP/2 GET https://localhost:5135/_vs/browserLink - null null
+2025-07-30 18:10:09.712 +03:00 [INF] Request:
+Protocol: HTTP/2
+Method: GET
+Scheme: https
+PathBase: 
+Path: /font-awesome/js/fontawesome.min.js
+2025-07-30 18:10:09.715 +03:00 [INF] Request finished HTTP/2 GET https://localhost:5135/_framework/aspnetcore-browser-refresh.js - 200 16521 application/javascript; charset=utf-8 5.9598ms
+2025-07-30 18:10:09.718 +03:00 [INF] Authorization failed. These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user.
+2025-07-30 18:10:09.724 +03:00 [INF] AuthenticationScheme: Identity.Application was challenged.
+2025-07-30 18:10:09.725 +03:00 [INF] HTTP GET /font-awesome/js/fontawesome.min.js responded 302 in 7.6178 ms
+2025-07-30 18:10:09.726 +03:00 [INF] Response:
+StatusCode: 302
+Location: https://localhost:5135/Account/Login?ReturnUrl=%2Ffont-awesome%2Fjs%2Ffontawesome.min.js
+2025-07-30 18:10:09.727 +03:00 [INF] Request finished HTTP/2 GET https://localhost:5135/font-awesome/js/fontawesome.min.js - 302 0 null 17.8048ms
+2025-07-30 18:10:09.729 +03:00 [INF] Request starting HTTP/2 GET https://localhost:5135/Account/Login?ReturnUrl=%2Ffont-awesome%2Fjs%2Ffontawesome.min.js - null null
+2025-07-30 18:10:09.732 +03:00 [INF] Request:
+Protocol: HTTP/2
+Method: GET
+Scheme: https
+PathBase: 
+Path: /Account/Login
+2025-07-30 18:10:09.734 +03:00 [INF] Executing endpoint 'ContactsManager.UI.Controllers.AccountController.Login (ContactsManager.UI)'
+2025-07-30 18:10:09.735 +03:00 [INF] Request finished HTTP/2 GET https://localhost:5135/_vs/browserLink - 200 null text/javascript; charset=UTF-8 24.691ms
+2025-07-30 18:10:09.736 +03:00 [INF] Route matched with {action = "Login", controller = "Account", area = ""}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Login() on controller ContactsManager.UI.Controllers.AccountController (ContactsManager.UI).
+2025-07-30 18:10:09.739 +03:00 [INF] Executing ViewResult, running view Login.
+2025-07-30 18:10:09.743 +03:00 [INF] Executed ViewResult - view Login executed in 4.1635ms.
+2025-07-30 18:10:09.745 +03:00 [INF] Executed action ContactsManager.UI.Controllers.AccountController.Login (ContactsManager.UI) in 6.0207ms
+2025-07-30 18:10:09.746 +03:00 [INF] Executed endpoint 'ContactsManager.UI.Controllers.AccountController.Login (ContactsManager.UI)'
+2025-07-30 18:10:09.746 +03:00 [INF] HTTP GET /Account/Login responded 200 in 12.8002 ms
+2025-07-30 18:10:09.748 +03:00 [INF] Response:
+StatusCode: 200
+Content-Type: text/html; charset=utf-8
+Date: Wed, 30 Jul 2025 15:10:08 GMT
+Server: Kestrel
+Cache-Control: [Redacted]
+Pragma: [Redacted]
+X-Global-Filter: [Redacted]
+2025-07-30 18:10:09.748 +03:00 [INF] Request finished HTTP/2 GET https://localhost:5135/Account/Login?ReturnUrl=%2Ffont-awesome%2Fjs%2Ffontawesome.min.js - 200 null text/html; charset=utf-8 20.0842ms
+2025-07-30 18:10:11.807 +03:00 [INF] Request starting HTTP/2 GET https://localhost:5135/Account/Register - null null
+2025-07-30 18:10:11.812 +03:00 [INF] Request:
+Protocol: HTTP/2
+Method: GET
+Scheme: https
+PathBase: 
+Path: /Account/Register
+2025-07-30 18:10:11.813 +03:00 [INF] Executing endpoint 'ContactsManager.UI.Controllers.AccountController.Register (ContactsManager.UI)'
+2025-07-30 18:10:11.815 +03:00 [INF] Route matched with {action = "Register", controller = "Account", area = ""}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Register() on controller ContactsManager.UI.Controllers.AccountController (ContactsManager.UI).
+2025-07-30 18:10:11.818 +03:00 [INF] Executing ViewResult, running view Register.
+2025-07-30 18:10:11.857 +03:00 [INF] Executed ViewResult - view Register executed in 39.8108ms.
+2025-07-30 18:10:11.859 +03:00 [INF] Executed action ContactsManager.UI.Controllers.AccountController.Register (ContactsManager.UI) in 42.4846ms
+2025-07-30 18:10:11.860 +03:00 [INF] Executed endpoint 'ContactsManager.UI.Controllers.AccountController.Register (ContactsManager.UI)'
+2025-07-30 18:10:11.861 +03:00 [INF] HTTP GET /Account/Register responded 200 in 48.3925 ms
+2025-07-30 18:10:11.863 +03:00 [INF] Response:
+StatusCode: 200
+Content-Type: text/html; charset=utf-8
+Date: Wed, 30 Jul 2025 15:10:10 GMT
+Server: Kestrel
+Cache-Control: [Redacted]
+Pragma: [Redacted]
+X-Global-Filter: [Redacted]
+2025-07-30 18:10:11.864 +03:00 [INF] Request finished HTTP/2 GET https://localhost:5135/Account/Register - 200 null text/html; charset=utf-8 57.428ms
+2025-07-30 18:10:11.884 +03:00 [INF] Request starting HTTP/2 GET https://localhost:5135/font-awesome/js/fontawesome.min.js - null null
+2025-07-30 18:10:11.885 +03:00 [INF] Request starting HTTP/2 GET https://localhost:5135/_vs/browserLink - null null
+2025-07-30 18:10:11.885 +03:00 [INF] Request starting HTTP/2 GET https://localhost:5135/_framework/aspnetcore-browser-refresh.js - null null
+2025-07-30 18:10:11.887 +03:00 [INF] Request:
+Protocol: HTTP/2
+Method: GET
+Scheme: https
+PathBase: 
+Path: /font-awesome/js/fontawesome.min.js
+2025-07-30 18:10:11.892 +03:00 [INF] Request finished HTTP/2 GET https://localhost:5135/_framework/aspnetcore-browser-refresh.js - 200 16521 application/javascript; charset=utf-8 7.7342ms
+2025-07-30 18:10:11.895 +03:00 [INF] Authorization failed. These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user.
+2025-07-30 18:10:11.899 +03:00 [INF] Request finished HTTP/2 GET https://localhost:5135/_vs/browserLink - 200 null text/javascript; charset=UTF-8 14.5382ms
+2025-07-30 18:10:11.901 +03:00 [INF] AuthenticationScheme: Identity.Application was challenged.
+2025-07-30 18:10:11.905 +03:00 [INF] HTTP GET /font-awesome/js/fontawesome.min.js responded 302 in 12.0855 ms
+2025-07-30 18:10:11.907 +03:00 [INF] Response:
+StatusCode: 302
+Location: https://localhost:5135/Account/Login?ReturnUrl=%2Ffont-awesome%2Fjs%2Ffontawesome.min.js
+2025-07-30 18:10:11.909 +03:00 [INF] Request finished HTTP/2 GET https://localhost:5135/font-awesome/js/fontawesome.min.js - 302 0 null 24.6217ms
+2025-07-30 18:10:11.912 +03:00 [INF] Request starting HTTP/2 GET https://localhost:5135/Account/Login?ReturnUrl=%2Ffont-awesome%2Fjs%2Ffontawesome.min.js - null null
+2025-07-30 18:10:11.915 +03:00 [INF] Request:
+Protocol: HTTP/2
+Method: GET
+Scheme: https
+PathBase: 
+Path: /Account/Login
+2025-07-30 18:10:11.916 +03:00 [INF] Executing endpoint 'ContactsManager.UI.Controllers.AccountController.Login (ContactsManager.UI)'
+2025-07-30 18:10:11.917 +03:00 [INF] Route matched with {action = "Login", controller = "Account", area = ""}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Login() on controller ContactsManager.UI.Controllers.AccountController (ContactsManager.UI).
+2025-07-30 18:10:11.919 +03:00 [INF] Executing ViewResult, running view Login.
+2025-07-30 18:10:11.924 +03:00 [INF] Executed ViewResult - view Login executed in 4.1334ms.
+2025-07-30 18:10:11.925 +03:00 [INF] Executed action ContactsManager.UI.Controllers.AccountController.Login (ContactsManager.UI) in 6.5093ms
+2025-07-30 18:10:11.926 +03:00 [INF] Executed endpoint 'ContactsManager.UI.Controllers.AccountController.Login (ContactsManager.UI)'
+2025-07-30 18:10:11.927 +03:00 [INF] HTTP GET /Account/Login responded 200 in 11.3092 ms
+2025-07-30 18:10:11.929 +03:00 [INF] Response:
+StatusCode: 200
+Content-Type: text/html; charset=utf-8
+Date: Wed, 30 Jul 2025 15:10:10 GMT
+Server: Kestrel
+Cache-Control: [Redacted]
+Pragma: [Redacted]
+X-Global-Filter: [Redacted]
+2025-07-30 18:10:11.930 +03:00 [INF] Request finished HTTP/2 GET https://localhost:5135/Account/Login?ReturnUrl=%2Ffont-awesome%2Fjs%2Ffontawesome.min.js - 200 null text/html; charset=utf-8 18.1556ms
+2025-07-30 18:10:22.634 +03:00 [INF] Request starting HTTP/2 GET https://localhost:5135/Account/IsEmailAlreadyRegistered?Email=admin2%40yahoo.com - null null
+2025-07-30 18:10:22.636 +03:00 [INF] Request:
+Protocol: HTTP/2
+Method: GET
+Scheme: https
+PathBase: 
+Path: /Account/IsEmailAlreadyRegistered
+2025-07-30 18:10:22.637 +03:00 [INF] Executing endpoint 'ContactsManager.UI.Controllers.AccountController.IsEmailAlreadyRegistered (ContactsManager.UI)'
+2025-07-30 18:10:22.641 +03:00 [INF] Route matched with {action = "IsEmailAlreadyRegistered", controller = "Account", area = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] IsEmailAlreadyRegistered(System.String) on controller ContactsManager.UI.Controllers.AccountController (ContactsManager.UI).
+2025-07-30 18:10:22.704 +03:00 [INF] Executed DbCommand (19ms) [Parameters=[@__normalizedEmail_0='?' (Size = 256)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(2) [a].[Id], [a].[AccessFailedCount], [a].[ConcurrencyStamp], [a].[Email], [a].[EmailConfirmed], [a].[LockoutEnabled], [a].[LockoutEnd], [a].[NormalizedEmail], [a].[NormalizedUserName], [a].[PasswordHash], [a].[PersonName], [a].[PhoneNumber], [a].[PhoneNumberConfirmed], [a].[SecurityStamp], [a].[TwoFactorEnabled], [a].[UserName]
+FROM [AspNetUsers] AS [a]
+WHERE [a].[NormalizedEmail] = @__normalizedEmail_0
+2025-07-30 18:10:22.708 +03:00 [INF] Executing JsonResult, writing value of type 'System.Boolean'.
+2025-07-30 18:10:22.712 +03:00 [INF] Executed action ContactsManager.UI.Controllers.AccountController.IsEmailAlreadyRegistered (ContactsManager.UI) in 69.78ms
+2025-07-30 18:10:22.714 +03:00 [INF] Executed endpoint 'ContactsManager.UI.Controllers.AccountController.IsEmailAlreadyRegistered (ContactsManager.UI)'
+2025-07-30 18:10:22.714 +03:00 [INF] HTTP GET /Account/IsEmailAlreadyRegistered responded 200 in 77.9269 ms
+2025-07-30 18:10:22.716 +03:00 [INF] Response:
+StatusCode: 200
+Content-Type: application/json; charset=utf-8
+Date: Wed, 30 Jul 2025 15:10:22 GMT
+Server: Kestrel
+X-Global-Filter: [Redacted]
+2025-07-30 18:10:22.718 +03:00 [INF] Request finished HTTP/2 GET https://localhost:5135/Account/IsEmailAlreadyRegistered?Email=admin2%40yahoo.com - 200 null application/json; charset=utf-8 83.9804ms
+2025-07-30 18:11:31.259 +03:00 [INF] Request starting HTTP/2 POST https://localhost:5135/Account/Register - application/x-www-form-urlencoded 322
+2025-07-30 18:11:31.270 +03:00 [INF] Request:
+Protocol: HTTP/2
+Method: POST
+Scheme: https
+PathBase: 
+Path: /Account/Register
+2025-07-30 18:11:31.271 +03:00 [INF] Executing endpoint 'ContactsManager.UI.Controllers.AccountController.Register (ContactsManager.UI)'
+2025-07-30 18:11:31.277 +03:00 [INF] Route matched with {action = "Register", controller = "Account", area = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Register(ContactsManager.Core.DTO.RegisterDTO) on controller ContactsManager.UI.Controllers.AccountController (ContactsManager.UI).
+2025-07-30 18:11:31.429 +03:00 [INF] Executed DbCommand (13ms) [Parameters=[@__normalizedUserName_0='?' (Size = 256)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [a].[Id], [a].[AccessFailedCount], [a].[ConcurrencyStamp], [a].[Email], [a].[EmailConfirmed], [a].[LockoutEnabled], [a].[LockoutEnd], [a].[NormalizedEmail], [a].[NormalizedUserName], [a].[PasswordHash], [a].[PersonName], [a].[PhoneNumber], [a].[PhoneNumberConfirmed], [a].[SecurityStamp], [a].[TwoFactorEnabled], [a].[UserName]
+FROM [AspNetUsers] AS [a]
+WHERE [a].[NormalizedUserName] = @__normalizedUserName_0
+2025-07-30 18:11:31.542 +03:00 [INF] Executed DbCommand (4ms) [Parameters=[@p0='?' (DbType = Guid), @p1='?' (DbType = Int32), @p2='?' (Size = 4000), @p3='?' (Size = 256), @p4='?' (DbType = Boolean), @p5='?' (DbType = Boolean), @p6='?' (DbType = DateTimeOffset), @p7='?' (Size = 256), @p8='?' (Size = 256), @p9='?' (Size = 4000), @p10='?' (Size = 4000), @p11='?' (Size = 4000), @p12='?' (DbType = Boolean), @p13='?' (Size = 4000), @p14='?' (DbType = Boolean), @p15='?' (Size = 256)], CommandType='"Text"', CommandTimeout='30']
+SET IMPLICIT_TRANSACTIONS OFF;
+SET NOCOUNT ON;
+INSERT INTO [AspNetUsers] ([Id], [AccessFailedCount], [ConcurrencyStamp], [Email], [EmailConfirmed], [LockoutEnabled], [LockoutEnd], [NormalizedEmail], [NormalizedUserName], [PasswordHash], [PersonName], [PhoneNumber], [PhoneNumberConfirmed], [SecurityStamp], [TwoFactorEnabled], [UserName])
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8, @p9, @p10, @p11, @p12, @p13, @p14, @p15);
+2025-07-30 18:11:31.557 +03:00 [INF] Executed DbCommand (2ms) [Parameters=[@__normalizedName_0='?' (Size = 256)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [a].[Id], [a].[ConcurrencyStamp], [a].[Name], [a].[NormalizedName]
+FROM [AspNetRoles] AS [a]
+WHERE [a].[NormalizedName] = @__normalizedName_0
+2025-07-30 18:11:31.564 +03:00 [INF] Executed DbCommand (1ms) [Parameters=[@__normalizedName_0='?' (Size = 256)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [a].[Id], [a].[ConcurrencyStamp], [a].[Name], [a].[NormalizedName]
+FROM [AspNetRoles] AS [a]
+WHERE [a].[NormalizedName] = @__normalizedName_0
+2025-07-30 18:11:31.583 +03:00 [INF] Executed DbCommand (2ms) [Parameters=[@p0='?' (DbType = Guid), @p1='?' (Size = 4000), @p2='?' (Size = 256), @p3='?' (Size = 256)], CommandType='"Text"', CommandTimeout='30']
+SET IMPLICIT_TRANSACTIONS OFF;
+SET NOCOUNT ON;
+INSERT INTO [AspNetRoles] ([Id], [ConcurrencyStamp], [Name], [NormalizedName])
+VALUES (@p0, @p1, @p2, @p3);
+2025-07-30 18:11:31.593 +03:00 [INF] Executed DbCommand (2ms) [Parameters=[@__normalizedRoleName_0='?' (Size = 256)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(2) [a].[Id], [a].[ConcurrencyStamp], [a].[Name], [a].[NormalizedName]
+FROM [AspNetRoles] AS [a]
+WHERE [a].[NormalizedName] = @__normalizedRoleName_0
+2025-07-30 18:11:31.608 +03:00 [INF] Executed DbCommand (2ms) [Parameters=[@__get_Item_0='?' (DbType = Guid), @__get_Item_1='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [a].[UserId], [a].[RoleId]
+FROM [AspNetUserRoles] AS [a]
+WHERE [a].[UserId] = @__get_Item_0 AND [a].[RoleId] = @__get_Item_1
+2025-07-30 18:11:31.613 +03:00 [INF] Executed DbCommand (1ms) [Parameters=[@__normalizedRoleName_0='?' (Size = 256)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(2) [a].[Id], [a].[ConcurrencyStamp], [a].[Name], [a].[NormalizedName]
+FROM [AspNetRoles] AS [a]
+WHERE [a].[NormalizedName] = @__normalizedRoleName_0
+2025-07-30 18:11:31.624 +03:00 [INF] Executed DbCommand (1ms) [Parameters=[@__normalizedUserName_0='?' (Size = 256)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [a].[Id], [a].[AccessFailedCount], [a].[ConcurrencyStamp], [a].[Email], [a].[EmailConfirmed], [a].[LockoutEnabled], [a].[LockoutEnd], [a].[NormalizedEmail], [a].[NormalizedUserName], [a].[PasswordHash], [a].[PersonName], [a].[PhoneNumber], [a].[PhoneNumberConfirmed], [a].[SecurityStamp], [a].[TwoFactorEnabled], [a].[UserName]
+FROM [AspNetUsers] AS [a]
+WHERE [a].[NormalizedUserName] = @__normalizedUserName_0
+2025-07-30 18:11:31.658 +03:00 [INF] Executed DbCommand (7ms) [Parameters=[@p0='?' (DbType = Guid), @p1='?' (DbType = Guid), @p17='?' (DbType = Guid), @p2='?' (DbType = Int32), @p3='?' (Size = 4000), @p18='?' (Size = 4000), @p4='?' (Size = 256), @p5='?' (DbType = Boolean), @p6='?' (DbType = Boolean), @p7='?' (DbType = DateTimeOffset), @p8='?' (Size = 256), @p9='?' (Size = 256), @p10='?' (Size = 4000), @p11='?' (Size = 4000), @p12='?' (Size = 4000), @p13='?' (DbType = Boolean), @p14='?' (Size = 4000), @p15='?' (DbType = Boolean), @p16='?' (Size = 256)], CommandType='"Text"', CommandTimeout='30']
+SET NOCOUNT ON;
+INSERT INTO [AspNetUserRoles] ([RoleId], [UserId])
+VALUES (@p0, @p1);
+UPDATE [AspNetUsers] SET [AccessFailedCount] = @p2, [ConcurrencyStamp] = @p3, [Email] = @p4, [EmailConfirmed] = @p5, [LockoutEnabled] = @p6, [LockoutEnd] = @p7, [NormalizedEmail] = @p8, [NormalizedUserName] = @p9, [PasswordHash] = @p10, [PersonName] = @p11, [PhoneNumber] = @p12, [PhoneNumberConfirmed] = @p13, [SecurityStamp] = @p14, [TwoFactorEnabled] = @p15, [UserName] = @p16
+OUTPUT 1
+WHERE [Id] = @p17 AND [ConcurrencyStamp] = @p18;
+2025-07-30 18:11:31.680 +03:00 [INF] Executed DbCommand (2ms) [Parameters=[@__user_Id_0='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT [a].[Id], [a].[ClaimType], [a].[ClaimValue], [a].[UserId]
+FROM [AspNetUserClaims] AS [a]
+WHERE [a].[UserId] = @__user_Id_0
+2025-07-30 18:11:31.695 +03:00 [INF] Executed DbCommand (2ms) [Parameters=[@__userId_0='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT [a0].[Name]
+FROM [AspNetUserRoles] AS [a]
+INNER JOIN [AspNetRoles] AS [a0] ON [a].[RoleId] = [a0].[Id]
+WHERE [a].[UserId] = @__userId_0
+2025-07-30 18:11:31.698 +03:00 [INF] Executed DbCommand (0ms) [Parameters=[@__normalizedName_0='?' (Size = 256)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [a].[Id], [a].[ConcurrencyStamp], [a].[Name], [a].[NormalizedName]
+FROM [AspNetRoles] AS [a]
+WHERE [a].[NormalizedName] = @__normalizedName_0
+2025-07-30 18:11:31.704 +03:00 [INF] Executed DbCommand (1ms) [Parameters=[@__role_Id_0='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT [a].[ClaimType], [a].[ClaimValue]
+FROM [AspNetRoleClaims] AS [a]
+WHERE [a].[RoleId] = @__role_Id_0
+2025-07-30 18:11:31.709 +03:00 [INF] AuthenticationScheme: Identity.Application signed in.
+2025-07-30 18:11:31.710 +03:00 [INF] Executing RedirectResult, redirecting to /persons/index.
+2025-07-30 18:11:31.711 +03:00 [INF] Executed action ContactsManager.UI.Controllers.AccountController.Register (ContactsManager.UI) in 432.6075ms
+2025-07-30 18:11:31.712 +03:00 [INF] Executed endpoint 'ContactsManager.UI.Controllers.AccountController.Register (ContactsManager.UI)'
+2025-07-30 18:11:31.712 +03:00 [INF] HTTP POST /Account/Register responded 302 in 441.5269 ms
+2025-07-30 18:11:31.713 +03:00 [INF] Response:
+StatusCode: 302
+Cache-Control: [Redacted]
+Expires: Thu, 01 Jan 1970 00:00:00 GMT
+Location: /persons/index
+Pragma: [Redacted]
+Set-Cookie: [Redacted]
+X-Global-Filter: [Redacted]
+2025-07-30 18:11:31.714 +03:00 [INF] Request finished HTTP/2 POST https://localhost:5135/Account/Register - 302 0 null 455.2745ms
+2025-07-30 18:11:31.718 +03:00 [INF] Request starting HTTP/2 GET https://localhost:5135/persons/index - null null
+2025-07-30 18:11:31.720 +03:00 [INF] Request:
+Protocol: HTTP/2
+Method: GET
+Scheme: https
+PathBase: 
+Path: /persons/index
+2025-07-30 18:11:31.722 +03:00 [INF] Executing endpoint 'CRUDExample.Controllers.PersonsController.Index (ContactsManager.UI)'
+2025-07-30 18:11:31.726 +03:00 [INF] Route matched with {action = "Index", controller = "Persons", area = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Index(System.String, System.String, System.String, ServiceContracts.Enums.SortedOrderOptions) on controller CRUDExample.Controllers.PersonsController (ContactsManager.UI).
+2025-07-30 18:11:31.728 +03:00 [INF] PersonsListActionFilter.OnActionExecuting method
+2025-07-30 18:11:31.729 +03:00 [INF] Index action of persons controller
+2025-07-30 18:11:31.729 +03:00 [INF] GetFilteredPersons of personsService
+2025-07-30 18:11:31.734 +03:00 [INF] Executed DbCommand (4ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [p].[PersonID], [p].[Address], [p].[CountryID], [p].[DateOfBirth], [p].[Email], [p].[Gender], [p].[PersonName], [p].[ReceiveNewsLetter], [p].[TaxIdentificationNumber], [c].[CountryID], [c].[CountryName]
+FROM [Persons] AS [p]
+LEFT JOIN [Countries] AS [c] ON [p].[CountryID] = [c].[CountryID]
+2025-07-30 18:11:31.736 +03:00 [INF] Time for filtered person from Database completed in 6.5 ms
+2025-07-30 18:11:31.737 +03:00 [INF] GetSortedPersons of personsService
+2025-07-30 18:11:31.738 +03:00 [INF] PersonsListActionFilter.OnActionExecuted method
+2025-07-30 18:11:31.738 +03:00 [INF] Executing ViewResult, running view Index.
+2025-07-30 18:11:31.741 +03:00 [INF] Executed ViewResult - view Index executed in 2.9652ms.
+2025-07-30 18:11:31.743 +03:00 [INF] Executed action CRUDExample.Controllers.PersonsController.Index (ContactsManager.UI) in 16.0744ms
+2025-07-30 18:11:31.744 +03:00 [INF] Executed endpoint 'CRUDExample.Controllers.PersonsController.Index (ContactsManager.UI)'
+2025-07-30 18:11:31.744 +03:00 [INF] HTTP GET /persons/index responded 200 in 23.8264 ms
+2025-07-30 18:11:31.746 +03:00 [INF] Response:
+StatusCode: 200
+Content-Type: text/html; charset=utf-8
+Date: Wed, 30 Jul 2025 15:11:31 GMT
+Server: Kestrel
+X-Global-Filter: [Redacted]
+X-Custom-Key: [Redacted]
+2025-07-30 18:11:31.747 +03:00 [INF] Request finished HTTP/2 GET https://localhost:5135/persons/index - 200 null text/html; charset=utf-8 29.4659ms
+2025-07-30 18:11:31.773 +03:00 [INF] Request starting HTTP/2 GET https://localhost:5135/font-awesome/js/fontawesome.min.js - null null
+2025-07-30 18:11:31.773 +03:00 [INF] Request starting HTTP/2 GET https://localhost:5135/_framework/aspnetcore-browser-refresh.js - null null
+2025-07-30 18:11:31.774 +03:00 [INF] Request starting HTTP/2 GET https://localhost:5135/_vs/browserLink - null null
+2025-07-30 18:11:31.776 +03:00 [INF] Request:
+Protocol: HTTP/2
+Method: GET
+Scheme: https
+PathBase: 
+Path: /font-awesome/js/fontawesome.min.js
+2025-07-30 18:11:31.779 +03:00 [INF] Request finished HTTP/2 GET https://localhost:5135/_framework/aspnetcore-browser-refresh.js - 200 16521 application/javascript; charset=utf-8 6.3175ms
+2025-07-30 18:11:31.784 +03:00 [INF] HTTP GET /font-awesome/js/fontawesome.min.js responded 404 in 1.5688 ms
+2025-07-30 18:11:31.791 +03:00 [INF] Request finished HTTP/2 GET https://localhost:5135/_vs/browserLink - 200 null text/javascript; charset=UTF-8 17.5995ms
+2025-07-30 18:11:31.791 +03:00 [INF] Response:
+StatusCode: 404
+2025-07-30 18:11:31.797 +03:00 [INF] Request finished HTTP/2 GET https://localhost:5135/font-awesome/js/fontawesome.min.js - 404 0 null 23.6108ms
+2025-07-30 18:11:31.801 +03:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://localhost:5135/font-awesome/js/fontawesome.min.js, Response status code: 404

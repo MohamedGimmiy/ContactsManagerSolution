@@ -1,0 +1,135 @@
+2025-08-08 19:21:26.558 +03:00 [INF] User profile is available. Using 'C:\Users\moham\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-08-08 19:21:26.789 +03:00 [INF] Now listening on: https://localhost:5135
+2025-08-08 19:21:26.822 +03:00 [INF] Application started. Press Ctrl+C to shut down.
+2025-08-08 19:21:26.823 +03:00 [INF] Hosting environment: Development
+2025-08-08 19:21:26.824 +03:00 [INF] Content root path: C:\Users\moham\source\repos\ContactsManagerSolution\ContactsManager.UI
+2025-08-08 19:21:27.988 +03:00 [INF] Request starting HTTP/2 GET https://localhost:5135/ - null null
+2025-08-08 19:21:28.081 +03:00 [INF] Request:
+Protocol: HTTP/2
+Method: GET
+Scheme: https
+PathBase: 
+Path: /
+2025-08-08 19:21:28.111 +03:00 [INF] Authorization failed. These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user.
+2025-08-08 19:21:28.125 +03:00 [INF] AuthenticationScheme: Identity.Application was challenged.
+2025-08-08 19:21:28.127 +03:00 [INF] HTTP GET / responded 302 in 43.6757 ms
+2025-08-08 19:21:28.130 +03:00 [INF] Response:
+StatusCode: 302
+Location: https://localhost:5135/Account/Login?ReturnUrl=%2F
+2025-08-08 19:21:28.136 +03:00 [INF] Request finished HTTP/2 GET https://localhost:5135/ - 302 0 null 162.332ms
+2025-08-08 19:21:28.152 +03:00 [INF] Request starting HTTP/2 GET https://localhost:5135/Account/Login?ReturnUrl=%2F - null null
+2025-08-08 19:21:28.157 +03:00 [INF] Request:
+Protocol: HTTP/2
+Method: GET
+Scheme: https
+PathBase: 
+Path: /Account/Login
+2025-08-08 19:21:28.168 +03:00 [INF] Executing endpoint 'ContactsManager.UI.Controllers.AccountController.Login (ContactsManager.UI)'
+2025-08-08 19:21:28.209 +03:00 [INF] Route matched with {action = "Login", controller = "Account", area = ""}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Login() on controller ContactsManager.UI.Controllers.AccountController (ContactsManager.UI).
+2025-08-08 19:21:28.374 +03:00 [INF] Executing ViewResult, running view Login.
+2025-08-08 19:21:28.544 +03:00 [INF] Executed ViewResult - view Login executed in 172.32ms.
+2025-08-08 19:21:28.549 +03:00 [INF] Executed action ContactsManager.UI.Controllers.AccountController.Login (ContactsManager.UI) in 337.7433ms
+2025-08-08 19:21:28.550 +03:00 [INF] Executed endpoint 'ContactsManager.UI.Controllers.AccountController.Login (ContactsManager.UI)'
+2025-08-08 19:21:28.551 +03:00 [INF] HTTP GET /Account/Login responded 200 in 393.8322 ms
+2025-08-08 19:21:28.554 +03:00 [INF] Response:
+StatusCode: 200
+Content-Type: text/html; charset=utf-8
+Date: Fri, 08 Aug 2025 16:21:27 GMT
+Server: Kestrel
+Cache-Control: [Redacted]
+Pragma: [Redacted]
+Set-Cookie: [Redacted]
+X-Global-Filter: [Redacted]
+X-Frame-Options: [Redacted]
+2025-08-08 19:21:28.558 +03:00 [INF] Request finished HTTP/2 GET https://localhost:5135/Account/Login?ReturnUrl=%2F - 200 null text/html; charset=utf-8 405.9336ms
+2025-08-08 19:21:28.572 +03:00 [INF] Request starting HTTP/2 GET https://localhost:5135/_framework/aspnetcore-browser-refresh.js - null null
+2025-08-08 19:21:28.572 +03:00 [INF] Request starting HTTP/2 GET https://localhost:5135/font-awesome/js/fontawesome.min.js - null null
+2025-08-08 19:21:28.573 +03:00 [INF] Request starting HTTP/2 GET https://localhost:5135/_vs/browserLink - null null
+2025-08-08 19:21:28.577 +03:00 [INF] Request:
+Protocol: HTTP/2
+Method: GET
+Scheme: https
+PathBase: 
+Path: /font-awesome/js/fontawesome.min.js
+2025-08-08 19:21:28.585 +03:00 [INF] Request finished HTTP/2 GET https://localhost:5135/_framework/aspnetcore-browser-refresh.js - 200 16521 application/javascript; charset=utf-8 12.7419ms
+2025-08-08 19:21:28.572 +03:00 [INF] Request starting HTTP/2 GET https://localhost:5135/stylesheet.css - null null
+2025-08-08 19:21:28.590 +03:00 [INF] Request:
+Protocol: HTTP/2
+Method: GET
+Scheme: https
+PathBase: 
+Path: /stylesheet.css
+2025-08-08 19:21:28.592 +03:00 [INF] Authorization failed. These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user.
+2025-08-08 19:21:28.594 +03:00 [INF] AuthenticationScheme: Identity.Application was challenged.
+2025-08-08 19:21:28.595 +03:00 [INF] HTTP GET /font-awesome/js/fontawesome.min.js responded 302 in 9.3684 ms
+2025-08-08 19:21:28.596 +03:00 [INF] Response:
+StatusCode: 302
+Location: https://localhost:5135/Account/Login?ReturnUrl=%2Ffont-awesome%2Fjs%2Ffontawesome.min.js
+2025-08-08 19:21:28.597 +03:00 [INF] Request finished HTTP/2 GET https://localhost:5135/font-awesome/js/fontawesome.min.js - 302 0 null 25.3536ms
+2025-08-08 19:21:28.597 +03:00 [INF] The file /stylesheet.css was not modified
+2025-08-08 19:21:28.600 +03:00 [INF] Request starting HTTP/2 GET https://localhost:5135/Account/Login?ReturnUrl=%2Ffont-awesome%2Fjs%2Ffontawesome.min.js - null null
+2025-08-08 19:21:28.601 +03:00 [INF] HTTP GET /stylesheet.css responded 304 in 8.8348 ms
+2025-08-08 19:21:28.603 +03:00 [INF] Request:
+Protocol: HTTP/2
+Method: GET
+Scheme: https
+PathBase: 
+Path: /Account/Login
+2025-08-08 19:21:28.605 +03:00 [INF] Response:
+StatusCode: 304
+Content-Type: text/css
+Accept-Ranges: bytes
+ETag: [Redacted]
+Last-Modified: Sat, 19 Jul 2025 12:21:03 GMT
+2025-08-08 19:21:28.606 +03:00 [INF] Request finished HTTP/2 GET https://localhost:5135/stylesheet.css - 304 null text/css 34.4929ms
+2025-08-08 19:21:28.607 +03:00 [INF] Executing endpoint 'ContactsManager.UI.Controllers.AccountController.Login (ContactsManager.UI)'
+2025-08-08 19:21:28.611 +03:00 [INF] Route matched with {action = "Login", controller = "Account", area = ""}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Login() on controller ContactsManager.UI.Controllers.AccountController (ContactsManager.UI).
+2025-08-08 19:21:28.621 +03:00 [INF] Executing ViewResult, running view Login.
+2025-08-08 19:21:28.631 +03:00 [INF] Executed ViewResult - view Login executed in 9.7531ms.
+2025-08-08 19:21:28.635 +03:00 [INF] Executed action ContactsManager.UI.Controllers.AccountController.Login (ContactsManager.UI) in 22.1091ms
+2025-08-08 19:21:28.639 +03:00 [INF] Executed endpoint 'ContactsManager.UI.Controllers.AccountController.Login (ContactsManager.UI)'
+2025-08-08 19:21:28.648 +03:00 [INF] HTTP GET /Account/Login responded 200 in 42.8937 ms
+2025-08-08 19:21:28.652 +03:00 [INF] Response:
+StatusCode: 200
+Content-Type: text/html; charset=utf-8
+Date: Fri, 08 Aug 2025 16:21:27 GMT
+Server: Kestrel
+Cache-Control: [Redacted]
+Pragma: [Redacted]
+X-Global-Filter: [Redacted]
+2025-08-08 19:21:28.652 +03:00 [INF] Request finished HTTP/2 GET https://localhost:5135/_vs/browserLink - 200 null text/javascript; charset=UTF-8 79.0882ms
+2025-08-08 19:21:28.653 +03:00 [INF] Request finished HTTP/2 GET https://localhost:5135/Account/Login?ReturnUrl=%2Ffont-awesome%2Fjs%2Ffontawesome.min.js - 200 null text/html; charset=utf-8 53.0605ms
+2025-08-08 19:21:28.668 +03:00 [INF] Request starting HTTP/2 GET https://localhost:5135/jquery.validate.unobtrusive.min.js - null null
+2025-08-08 19:21:28.669 +03:00 [INF] Request:
+Protocol: HTTP/2
+Method: GET
+Scheme: https
+PathBase: 
+Path: /jquery.validate.unobtrusive.min.js
+2025-08-08 19:21:28.670 +03:00 [INF] The file /jquery.validate.unobtrusive.min.js was not modified
+2025-08-08 19:21:28.672 +03:00 [INF] HTTP GET /jquery.validate.unobtrusive.min.js responded 304 in 1.5039 ms
+2025-08-08 19:21:28.677 +03:00 [INF] Response:
+StatusCode: 304
+Content-Type: text/javascript
+Accept-Ranges: bytes
+ETag: [Redacted]
+Last-Modified: Thu, 26 Jun 2025 13:07:28 GMT
+2025-08-08 19:21:28.678 +03:00 [INF] Request finished HTTP/2 GET https://localhost:5135/jquery.validate.unobtrusive.min.js - 304 null text/javascript 10.5527ms
+2025-08-08 19:21:28.720 +03:00 [INF] Request starting HTTP/2 GET https://localhost:5135/favicon.ico - null null
+2025-08-08 19:21:28.724 +03:00 [INF] Request:
+Protocol: HTTP/2
+Method: GET
+Scheme: https
+PathBase: 
+Path: /favicon.ico
+2025-08-08 19:21:28.726 +03:00 [INF] The file /favicon.ico was not modified
+2025-08-08 19:21:28.729 +03:00 [INF] HTTP GET /favicon.ico responded 304 in 2.7384 ms
+2025-08-08 19:21:28.732 +03:00 [INF] Response:
+StatusCode: 304
+Content-Type: image/x-icon
+Accept-Ranges: bytes
+ETag: [Redacted]
+Last-Modified: Thu, 24 Jul 2025 11:59:10 GMT
+2025-08-08 19:21:28.735 +03:00 [INF] Request finished HTTP/2 GET https://localhost:5135/favicon.ico - 304 null image/x-icon 14.4621ms
